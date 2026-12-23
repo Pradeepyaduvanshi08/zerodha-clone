@@ -1,0 +1,54 @@
+
+@'
+# Environment and credentials
+.env
+.env.*
+*.env
+!.env.example
+atlas-credentials.env
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build files
+dist/
+build/
+coverage/
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+'@ | Set-Content .gitignore
+
+# All environment files
+.env
+.env.*
+*.env
+**/.env
+**/.env.*
+**/*.env
+
+# Allow example files
+!.env.example
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build files
+dist/
+build/
+coverage/
+
+# Logs
+*.log
+*-history.bundle
